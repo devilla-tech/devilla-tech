@@ -60,26 +60,41 @@
 
 ---
 
-### 💻 Terminal `codixs@kali`
+### 📸 Galería de Proyectos & Hardware
 
-```bash
-┌──(codixs㉿kali)-[~]
-└─$ neofetch --profile
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/foto1.png" alt="Proyecto 1" width="100%"/>
+        <br/>
+        <b>📄 PDF Merger & Auto-Indexer</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/foto2.png" alt="Proyecto 2" width="100%"/>
+        <br/>
+        <b>🛒 Hackathon TecNM / Retail IA</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./assets/foto3.png" alt="Proyecto 3" width="100%"/>
+        <br/>
+        <b>📡 Prototipos ESP32 & IoT</b>
+      </td>
+      <td align="center" width="50%">
+        <img src="./assets/foto4.png" alt="Proyecto 4" width="100%"/>
+        <br/>
+        <b>🌦️ Plataforma Clima Coahuila</b>
+      </td>
+    </tr>
+  </table>
+</div>
 
-       _,met$$$$$gg.          codixs@github
-    ,g$$$$$$$$$$$$$$$P.       -------------------------
-  ,g$$P"     """Y$$.".        OS: Windows 11 / Kali Linux Dual Env
- ,$$P'              `$$$.     Role: Software Engineering Student (ITSA)
-',$$P       ,ggs.     `$$b:   Focus: Automation, AppSec, IoT & Computer Vision
-`d$$'     ,$P"'   .    $$$    Editors: VS Code / Vim
- $$P      d$'     ,    $$P    Browsers: Firefox & Edge DevTools
- $$:      $$.   -    ,d$$'    Status: Building cool stuff with Python & C++
- $$;      Y$b._   _,d$P'
- Y$$.    `.`"Y$$$$P"'
- `$$b      "-.__
-  `Y$$
-   `Y$$.
-     `$$b.
-       `Y$$b.
-          `"Y$b._
-              `"""
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=Codixs&color=89b4fa&style=for-the-badge&label=VISITAS+AL+PERFIL)
+
+</div>
