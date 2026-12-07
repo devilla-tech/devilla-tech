@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Codixs-181717?style=for-the-badge&logo=github)](https://github.com/Codixs)
 [![Devpost](https://img.shields.io/badge/Devpost-Hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-Codixs-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/)
-[![Location](https://img.shields.io/badge/Ciudad_Acu%C3%B1a-Coahuila%2C_MX-2EA44F?style=for-the-badge)](#)
+[![Location](https://img.shields.io/badge/-Coahuila%2C_MX-2EA44F?style=for-the-badge)](#)
 
 </div>
 
@@ -52,43 +52,12 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-2EA44F?style=for-the-badge&logo=python&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 ![Telegram Bot](https://img.shields.io/badge/Telegram_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
----
 
-### 📸 Galería de Proyectos & Hardware
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="./assets/foto1.png" alt="Proyecto 1" width="100%"/>
-        <br/>
-        <b>📄 PDF Merger & Auto-Indexer</b>
-      </td>
-      <td align="center" width="50%">
-        <img src="./assets/foto2.png" alt="Proyecto 2" width="100%"/>
-        <br/>
-        <b>🛒 Hackathon TecNM / Retail IA</b>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="./assets/foto3.png" alt="Proyecto 3" width="100%"/>
-        <br/>
-        <b>📡 Prototipos ESP32 & IoT</b>
-      </td>
-      <td align="center" width="50%">
-        <img src="./assets/foto4.png" alt="Proyecto 4" width="100%"/>
-        <br/>
-        <b>🌦️ Plataforma Clima Coahuila</b>
-      </td>
-    </tr>
-  </table>
 </div>
 
 ---
