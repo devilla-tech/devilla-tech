@@ -1,16 +1,13 @@
 <div align="center">
 
-<!-- Banner animado superior -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:89b4fa&height=200&section=header&text=Francisco%20Villa%20|%20Codixs&fontSize=42&fontColor=cdd6f4&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20IoT%20%26%20Full-Stack%20Dev&descAlignY=58&descSize=16" width="100%"/>
+# ⚡ Francisco Villa `| Codixs`
 
-<!-- Subtítulo dinámico -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=89B4FA&center=true&vCenter=true&width=650&lines=Estudiante+de+Ing.+en+Sistemas+Computacionales+(ITSA);Desarrollador+Full-Stack+%26+Automatizaci%C3%B3n+en+Python;Pentesting%2C+Seguridad+en+Redes+%26+Sistemas+Embebidos+IoT;Creador+de+contenido+tech+en+Codixs+%2F+CrashDev" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=89B4FA&center=true&vCenter=true&width=720&lines=Ing.+en+Sistemas+Computacionales+%40+ITSA+-+TecNM;Full-Stack+Dev+%26+Automatizaci%C3%B3n+en+Python;Pentesting%2C+Seguridad+en+Redes+%26+Sistemas+IoT;Creador+de+contenido+tech+en+Codixs+%2F+CrashDev" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Badges de contacto y redes -->
 [![GitHub](https://img.shields.io/badge/GitHub-Codixs-181717?style=for-the-badge&logo=github)](https://github.com/Codixs)
 [![Devpost](https://img.shields.io/badge/Devpost-Hackathons-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-Codixs-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/)
@@ -51,36 +48,38 @@
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
 ![Arduino](https://img.shields.io/badge/ESP32_%2F_Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
+#### IA, Visión por Computadora & Librerías Python
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-2EA44F?style=for-the-badge&logo=python&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Telegram Bot](https://img.shields.io/badge/Telegram_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 </div>
 
 ---
 
-### 🚀 Proyectos Destacados
+### 💻 Terminal `codixs@kali`
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| 📄 **PDF Merger & Auto-Indexer** | App de escritorio oscura para unir hasta 16 PDFs, filtrar rangos de páginas y generar índices automáticos offline. | `Python` `Tkinter` `pypdf` `ReportLab` |
-| 🌦️ **Clima Coahuila Web** | Plataforma meteorológica responsiva con pronóstico en tiempo real y extendido para los municipios de Coahuila. | `HTML/CSS` `JS` `Weather API` |
-| 🛒 **Glazed Co. & DAI (Hackathon)** | Sistema inteligente de retail con conteo de personas por cámara, inventario en vivo y alertas por voz/Telegram. | `YOLOv8` `Supabase` `Gemini API` `ElevenLabs` |
-| ❤️ **Lumi IoT Health Monitor** | Dashboard biomédico en tiempo real conectado a un oxímetro ESP32 con alertas automatizadas a Telegram. | `ESP32` `MAX30102` `Chart.js` `Telegram API` |
-| 🎵 **YŪGEN / CyberSound** | Reproductor web local con almacenamiento persistente en navegador y búsqueda integrada. | `JavaScript` `IndexedDB` `Cloudflare Workers` |
-| 🚗 **AUTO FINDER** | Sistema experto de recomendación y catálogo de vehículos con filtros dinámicos. | `Python` `CustomTkinter` `HTML/JS` |
+```bash
+┌──(codixs㉿kali)-[~]
+└─$ neofetch --profile
 
----
-
-### 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Codixs&show_icons=true&theme=catppuccin_mocha&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codixs&layout=compact&langs_count=8&theme=catppuccin_mocha&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Codixs&theme=catppuccin-mocha&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:89b4fa,50:313244,100:1e1e2e&height=100&section=footer" width="100%"/>
-</div>
+       _,met$$$$$gg.          codixs@github
+    ,g$$$$$$$$$$$$$$$P.       -------------------------
+  ,g$$P"     """Y$$.".        OS: Windows 11 / Kali Linux Dual Env
+ ,$$P'              `$$$.     Role: Software Engineering Student (ITSA)
+',$$P       ,ggs.     `$$b:   Focus: Automation, AppSec, IoT & Computer Vision
+`d$$'     ,$P"'   .    $$$    Editors: VS Code / Vim
+ $$P      d$'     ,    $$P    Browsers: Firefox & Edge DevTools
+ $$:      $$.   -    ,d$$'    Status: Building cool stuff with Python & C++
+ $$;      Y$b._   _,d$P'
+ Y$$.    `.`"Y$$$$P"'
+ `$$b      "-.__
+  `Y$$
+   `Y$$.
+     `$$b.
+       `Y$$b.
+          `"Y$b._
+              `"""
